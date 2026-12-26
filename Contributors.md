@@ -30,6 +30,7 @@ Hello Everyone
 - [drrayeast](https://github.com/dr-ray-east)
 - [Jasraj Kothamasu] (https://github.com/jasrajkothamasu/first-contributions.git)
 - [Meenakshi] ((https://github.com/machavarapumeenakshi3-collab)
+- [STROKE-MODS] (https://github.com/STROKE-MODS)
 - [Aisha](https://github.com/adalviacd-pixel)
 - [Martin Aliaga](https://github.com/martin2487a)
 - [Medha Bhatnagar](https://github.com/medha-bhatnagar)
@@ -64,6 +65,7 @@ Hello Everyone
 Heyy buddies ... This is my first ever contribution ... Lets root for better yyayayaya 
 - [Dhairya](https://github.com) ….. my first contribution 
 - [tanay](https://github.com)
+- [Gagan KB](https://github.com/gagankishoreint-glitch)
 - [PoomrapeeS](https://github.com/PoomrapeeS)
 - [Pranjal](https://github.com/Pranjal685) my very first open source contribution
 - [Pradeep Kumar Mandal](https://github.com/pradeepkr7583-hub) This is my First open source contribution.
