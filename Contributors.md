@@ -7,8 +7,10 @@ Hello Everyone
 [Milko aboma]  (https://github.com/Mil-ko)     
  [Mukund soni] (https://github.com/muku7848/first-contributions.git)
 - [Akhand Pratap Yadav](https://github.com/akhandpratapyadav320-dotcom)
+-[Neelabh Shukla]
 - [Gautam Bhushan](https://github.com/gautam-1612) - Starting.
 - [Atul Singh](https://github.com/BladeJustice) let me cook
+- [Paulo Kanagusto](https://github.com/Paulo-Kanagusto)
 - [Kadambari Yewale](https://github.com/kads9905)
 - [Ravikant Mudgal](https://github.com/RaviMudgal)
 - [Mit Beladiya](https://github.com/MitBeladiya001)
@@ -48,6 +50,7 @@ Hello Everyone
 - [Geetansh Singh](https://github.com/venomstack14)
 - [Sriya A](https://github.com/whysriya0)
 - [Vandana Kumari](https://github.com/Vandana4346)
+- [Shagiss](https://github.com/shagiss)
 - [Sarah Mamdouh](https://github.com/saramamdouh001)
 - [MAK](https://github.com/itsmaazdev) - [LinkedIn](https://www.linkedin.com/in/maaz-khan-9124232bb/)
 - [Banks Billings](https://github.com/banksbillings)
@@ -5257,6 +5260,7 @@ andrewcodess
 - [Ranfery659](https://github.com/Ranfery659)
 - [Yadidiah Kanaparthi] (https://github.com/YADIDidiah24)
 - [Madhav Singh](https://github.com/maddy710)
+- [Amitabh Roy](https://github.com/ar-amitabh)
 - [Ayushna Bora](https://github.com/AyushnaBora95)
 - [Madhushree Mirji](https://github.com/madhushree-mirji/)
 - [Davy Jones](https://github.com/davyjones7321)
