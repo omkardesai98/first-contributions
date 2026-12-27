@@ -10483,6 +10483,7 @@ Learning to open source
 - [teaslove](https://github.com/teaslove)
 -[sai dharshini](https://github.com/SAI-2509)
 ---05m_#first contribution_THX!
+- [Manish Suthar](https://github.com/Manish-at-git)- My first open-source contribution!
 
 - [CandiceLuo](https://github.com/CandiceLuo123) - This is my first open-source contribution!
 Ardhra
@@ -10496,3 +10497,4 @@ Ardhra
 - [Vadivel 2104](https://github.com/vadivel2104) - My First Open Source Contribution!
 - [Neeraja Akshaya](https://github.com/neerajaakshaya)- My first open-source contribution.
 - Sri Praharsha
+- [weddev-fvr](https://github.com/weddev-fvr) - My First Open source contribution before 2027
